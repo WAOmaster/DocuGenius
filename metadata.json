@@ -1,0 +1,5 @@
+{
+  "name": "DocuGenius AI Editor",
+  "description": "An intelligent PDF editor that uses Gemini AI to analyze, regenerate, and edit document content including text and images in English and Sinhala.",
+  "requestFramePermissions": []
+}
